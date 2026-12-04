@@ -79,4 +79,4 @@ The following README limitations remain unresolved in this release. “Blocked b
 
 ---
 
-**Release note:** This document records the selected project decisions and the known gaps that remain in this release. The `v1.0.0` tag identifies the exact commit; it does not, by itself, prove production readiness. Production use would require validated payment-provider idempotency, successful LangGraph verification, and appropriate operational controls.
+**Release note:** This document records the selected project decisions and the known gaps that remain in this release.
